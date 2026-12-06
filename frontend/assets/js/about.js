@@ -14,9 +14,7 @@ function init() {
     <section class="container section-tight">
       <h2>Our Team</h2>
       <div class="team-grid">
-        <div>Arvin Andiappan</div>
         <div>Prabhjot Singh</div>
-        <div>Rafael Caculba</div>
         <div>Ved Jigneshkumar Dabhi</div>
       </div>
     </section>
