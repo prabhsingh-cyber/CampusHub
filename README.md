@@ -2,9 +2,7 @@
 A web-based platform for San Jose State University students to discover events, academic resources, and deals — all in one place.
 
 ## 👥 Team
-- Arvin Andiappan
 - Prabhjot Singh
-- Rafael Caculba
 - Ved Dabhi
 
 **Course:** CMPE 131 - Software Engineering I  
