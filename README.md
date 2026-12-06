@@ -1,4 +1,4 @@
-# StudentHub 🎓
+# CampusHub 🎓
 A web-based platform for San Jose State University students to discover events, academic resources, and deals — all in one place.
 
 ## 👥 Team
@@ -52,8 +52,8 @@ https://studenthub-backend-rpn0.onrender.com
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Wayfleh/SJSU-Software-Engineering-Project.git
-cd SJSU-Software-Engineering-Project
+git clone https://github.com/prabhsingh-cyber/CampusHub.git
+cd CampusHub
 ```
 
 2. **Install backend dependencies**
@@ -73,7 +73,7 @@ npm run dev
 ## 📁 Project Structure
 
 ```
-SJSU-Software-Engineering-Project/
+CampusHub/
 ├── frontend/
 │   ├── HTML/          # All HTML pages
 │   ├── assets/
